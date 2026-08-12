@@ -1,0 +1,334 @@
+<!DOCTYPE html><html class="dark" lang="es" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Automotriz Lima Sur | Tu taller mecánico de confianza</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;family=Jetbrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-error": "#690005", "on-secondary-container": "#b4b5b5", "inverse-primary": "#855050", secondary: "#c6c6c7", "on-tertiary-fixed-variant": "#004d65", primary: "#fab5b5", "surface-container": "#1e2020", "primary-container": "#320c0e", "surface-variant": "#343535", outline: "#8f9097", "surface-dim": "#121414", "primary-fixed": "#ffdad9", "primary-fixed-dim": "#fab5b5", "on-error-container": "#ffdad6", "on-secondary-fixed-variant": "#454747", "on-primary-fixed-variant": "#693939", "on-surface-variant": "#c5c6cd", "surface-container-lowest": "#0d0e0f", "tertiary-fixed-dim": "#6cd2ff", "outline-variant": "#44474d", "on-primary-fixed": "#350f11", error: "#ffb4ab", background: "#121414", "on-tertiary-fixed": "#001f2a", "on-secondary": "#2f3131", "on-background": "#e3e2e2", "inverse-surface": "#e3e2e2", "secondary-fixed-dim": "#c6c6c7", "on-primary-container": "#ad7272", "on-tertiary-container": "#008db6", "tertiary-fixed": "#bfe9ff", "tertiary-container": "#001c27", "surface-container-highest": "#343535", "surface-container-high": "#292a2a", "on-secondary-fixed": "#1a1c1c", surface: "#121414", "inverse-on-surface": "#2f3131", "error-container": "#93000a", "on-tertiary": "#003547", "on-surface": "#e3e2e2", "surface-container-low": "#1a1c1c", "secondary-fixed": "#e2e2e2", tertiary: "#6cd2ff", "surface-tint": "#fab5b5", "surface-bright": "#38393a", "secondary-container": "#454747", "on-primary": "#4f2324"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {gutter: "24px", "margin-desktop": "64px", unit: "8px", "container-max": "1280px", "margin-mobile": "16px"}, fontFamily: {"display-lg": ["Montserrat"], "body-lg": ["Inter"], "title-md": ["Montserrat"], "label-technical": ["JetBrains Mono"], "headline-lg": ["Montserrat"], "headline-lg-mobile": ["Montserrat"], "body-md": ["Inter"], "label-sm": ["Inter"], headline: ["Montserrat"], display: ["Montserrat"], body: ["Inter"], label: ["Jetbrains Mono"]}, fontSize: {"display-lg": ["48px", {lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "title-md": ["20px", {lineHeight: "28px", fontWeight: "600"}], "label-technical": ["14px", {lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "500"}], "headline-lg": ["32px", {lineHeight: "40px", fontWeight: "700"}], "headline-lg-mobile": ["24px", {lineHeight: "32px", fontWeight: "700"}], "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "label-sm": ["12px", {lineHeight: "16px", fontWeight: "600"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .symbol-filled {
+            font-variation-settings: 'FILL' 1;
+        }
+        .tech-gradient {
+            background: linear-gradient(135deg, rgba(10, 25, 47, 0.9) 0%, rgba(14, 20, 26, 0.95) 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-color: rgba(255, 182, 147, 0.3);
+        }
+        .grid-pattern {
+            background-image: linear-gradient(rgba(143, 144, 151, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(143, 144, 151, 0.05) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-tertiary selection:text-surface">
+<!-- Top Navigation -->
+<nav class="docked full-width top-0 sticky bg-surface-container dark:bg-surface-container border-b border-outline-variant dark:border-outline-variant shadow-md z-50">
+<div class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter max-w-container-max mx-auto h-20">
+<a class="font-display-lg text-display-lg font-bold text-on-surface dark:text-on-surface text-2xl tracking-tighter" href="#">Automotriz<br>Lima Sur</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-tertiary font-bold border-b-2 border-tertiary pb-1 font-title-md text-title-md hover:text-tertiary transition-colors duration-200" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-title-md text-title-md hover:text-tertiary transition-colors duration-200" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-title-md text-title-md hover:text-tertiary transition-colors duration-200" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-title-md text-title-md hover:text-tertiary transition-colors duration-200" href="#testimonios">Testimonios</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-title-md text-title-md hover:text-tertiary transition-colors duration-200" href="#ubicacion">Ubicación</a>
+</div>
+<div class="hidden lg:flex items-center space-x-4">
+<a class="text-tertiary dark:text-tertiary font-title-md text-title-md flex items-center hover:text-tertiary transition-colors duration-200 group" href="tel:+51994422368">
+<span class="material-symbols-outlined mr-2 group-hover:scale-110 transition-transform">call</span>
+                    Llamar ahora
+                </a>
+<a class="bg-tertiary text-on-tertiary font-title-md text-title-md px-6 py-2 rounded font-bold flex items-center scale-95 active:scale-90 transition-transform shadow-[0_4px_14px_0_rgba(255,182,147,0.39)] hover:shadow-[0_6px_20px_rgba(255,182,147,0.23)] hover:bg-tertiary-fixed-dim" href="https://wa.me/51994422368">
+<span class="material-symbols-outlined mr-2">chat</span>
+                    WhatsApp
+                </a>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-[921px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-40 mix-blend-luminosity" data-alt="A highly detailed, cinematic shot of a pristine, modern automotive workshop. Clean epoxy floors, professional tool chests, and a car raised on a hydraulic lift. The lighting is moody and dramatic with cool blue industrial tones contrasting with warm, technical orange accent lights. Technical, premium, and trustworthy atmosphere." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBGb7pbyN-bqvVN6GZfb-RIkRuzHYXdrcyj7SPAEY6hiZ-FqCGYvqDfDjvNlEJYlAW7PU0NFdO3UfvtACBXrdkg4IQX9TgHz3XnSQTWIc4wH1JX5skiObScQLKKvc131bat6Cks0jh82ttsczr2lOfbocdyt59KisjcpGMCyrzyQ9msIbVAzATRUpzzisNkGKj24szY-9pQ_li7sLaL005idV9SwOTM0MSzK-7Q9jE0QszCZwT0MGZiSg&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+<div class="absolute inset-0 grid-pattern opacity-30"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-12 items-center pt-20">
+<div class="space-y-8">
+<div class="inline-flex items-center space-x-2 bg-surface-container-high border border-outline-variant px-4 py-2 rounded-full backdrop-blur-sm">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined symbol-filled text-sm">star</span>
+<span class="material-symbols-outlined symbol-filled text-sm">star</span>
+<span class="material-symbols-outlined symbol-filled text-sm">star</span>
+<span class="material-symbols-outlined symbol-filled text-sm">star</span>
+<span class="material-symbols-outlined symbol-filled text-sm">star</span>
+</div>
+<span class="font-label-technical text-label-technical text-on-surface-variant">10 reseñas de 5 estrellas</span>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-6xl lg:text-7xl font-bold text-on-surface leading-tight">
+                    Tu auto en las <span class="text-tertiary">mejores manos</span> de Lima Sur
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl border-l-4 border-tertiary pl-4">
+                    Servicio técnico especializado con diagnóstico computarizado. Garantizamos precisión mecánica, repuestos originales y entrega puntual para que vuelvas a la ruta con total seguridad.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="bg-tertiary text-on-tertiary px-8 py-4 rounded font-title-md text-title-md font-bold flex items-center justify-center hover:bg-tertiary-fixed-dim transition-all shadow-[0_10px_20px_rgba(255,182,147,0.2)] active:scale-95" href="tel:+51" onclick="this.innerHTML='&lt;span class=&quot;material-symbols-outlined mr-2&quot;&gt;call&lt;/span&gt; +51 994 422 368'; return false;">
+<span class="material-symbols-outlined mr-2">call</span>
+                        Llamar ahora
+                    </a>
+<a class="bg-surface-container-high border border-outline-variant text-on-surface px-8 py-4 rounded font-title-md text-title-md font-bold flex items-center justify-center hover:bg-surface-variant hover:border-tertiary transition-all active:scale-95" href="https://wa.me/51994422368">
+<span class="material-symbols-outlined mr-2 text-tertiary">chat</span>
+                        WhatsApp
+                    </a>
+</div>
+</div>
+<div class="hidden md:block relative">
+<div class="absolute inset-0 bg-tertiary/20 blur-[100px] rounded-full"></div>
+<div class="relative bg-primary-container border border-outline-variant/30 rounded-xl p-8 shadow-2xl backdrop-blur-md">
+<h3 class="font-headline-lg text-headline-lg mb-6">Diagnóstico Rápido</h3>
+<form class="space-y-4">
+<div>
+<label class="block font-label-technical text-label-technical text-on-surface-variant mb-2">10 reseñas de 5 estrellas</label>
+<input class="w-full bg-surface-container border border-outline-variant rounded p-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary outline-none transition-colors font-body-md" placeholder="Ej. Toyota Yaris 2018" type="text">
+</div>
+<div>
+<label class="block font-label-technical text-label-technical text-on-surface-variant mb-2">10 reseñas de 5 estrellas</label>
+<select class="w-full bg-surface-container border border-outline-variant rounded p-3 text-on-surface focus:border-tertiary focus:ring-1 focus:ring-tertiary outline-none transition-colors font-body-md">
+<option>Mantenimiento por kilometraje</option>
+<option>Ruido extraño en motor/frenos</option>
+<option>Luz de Check Engine encendida</option>
+<option>Problemas de encendido</option>
+<option>Otro</option>
+</select>
+</div>
+<button class="w-full bg-tertiary text-on-tertiary font-title-md text-title-md font-bold py-3 rounded mt-4 hover:bg-tertiary-fixed-dim transition-colors" type="button">
+                            Solicitar Presupuesto
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</header>
+<!-- Trust Bar -->
+<section class="bg-surface-container-low border-y border-outline-variant/50 py-12">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-outline-variant/30">
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-3">verified</span>
+<h4 class="font-title-md text-title-md text-on-surface">15+ Años</h4>
+<p class="font-label-technical text-label-technical text-on-surface-variant mt-1">de Experiencia</p>
+</div>
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-3">gpp_good</span>
+<h4 class="font-title-md text-title-md text-on-surface">Garantía Escrita</h4>
+<p class="font-label-technical text-label-technical text-on-surface-variant mt-1">en cada trabajo</p>
+</div>
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-3">settings</span>
+<h4 class="font-title-md text-title-md text-on-surface">Repuestos Originales</h4>
+<p class="font-label-technical text-label-technical text-on-surface-variant mt-1">Calidad OEM</p>
+</div>
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-3">computer</span>
+<h4 class="font-title-md text-title-md text-on-surface">Diagnóstico Avanzado</h4>
+<p class="font-label-technical text-label-technical text-on-surface-variant mt-1">Scanners de última gen</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid (Bento Style) -->
+<section class="py-24 max-w-container-max mx-auto px-gutter" id="servicios">
+<div class="mb-16 text-center max-w-3xl mx-auto">
+<h2 class="font-display-lg text-display-lg md:text-5xl font-bold mb-4">Nuestros <span class="text-tertiary">Servicios</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Soluciones integrales para el mantenimiento y reparación de tu vehículo, con la precisión técnica que nos caracteriza.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="lg:col-span-2 bg-primary-container border border-outline-variant/30 rounded-xl p-8 card-hover relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10 flex flex-col h-full justify-between">
+<div>
+<div class="bg-surface-container w-16 h-16 rounded-lg flex items-center justify-center border border-outline-variant/50 mb-6 shadow-lg">
+<span class="material-symbols-outlined text-3xl text-tertiary">build</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg mb-3">Mantenimiento Preventivo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-xl">Cambio de aceite, filtros, fluidos y revisión de 30 puntos de seguridad para mantener la garantía y rendimiento de tu motor.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical hover:underline mt-auto" href="https://wa.me/51994422368">
+                        Consultar por WhatsApp <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Standard Cards -->
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">tire_repair</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Frenos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Revisión de pastillas, discos, líquido y sistema ABS.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">align_horizontal_center</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Alineación y Balanceo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Precisión láser para evitar desgaste irregular de neumáticos.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">troubleshoot</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Diagnóstico Computarizado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Lectura de códigos OBD2 y análisis de sensores.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">settings_suggest</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Mecánica General</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Reparaciones complejas de motor, suspensión y transmisión.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">bolt</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Inyección Electrónica</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Limpieza de inyectores, revisión de bomba de combustible y optimización de consumo.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar por WhatsApp <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-6 card-hover flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-3xl text-tertiary mb-4">autorenew</span>
+<h3 class="font-title-md text-title-md font-bold mb-2">Cambio de Correas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm">Sustitución de correa de distribución y accesorios con herramientas de sincronización precisas.</p>
+</div>
+<a class="inline-flex items-center text-tertiary font-label-technical text-label-technical text-sm hover:underline" href="https://wa.me/51994422368">Consultar por WhatsApp <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Intermediate CTA -->
+<section class="bg-tertiary py-16 relative overflow-hidden">
+<div class="absolute inset-0 grid-pattern opacity-10"></div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10 flex flex-col md:flex-row items-center justify-between">
+<div class="mb-8 md:mb-0">
+<h2 class="font-display-lg text-display-lg text-on-tertiary font-bold mb-2">¿Tu auto necesita revisión?</h2>
+<p class="font-body-lg text-body-lg text-on-tertiary/80 font-medium">No esperes a que sea tarde. Agenda tu diagnóstico hoy mismo.</p>
+</div>
+<a class="bg-surface text-on-surface font-title-md text-title-md px-8 py-4 rounded font-bold shadow-xl hover:bg-surface-container hover:-translate-y-1 transition-all flex items-center whitespace-nowrap" href="https://wa.me/51994422368">
+<span class="material-symbols-outlined mr-2">calendar_month</span>
+                Agendar Cita
+            </a>
+</div>
+</section>
+<!-- Footer -->
+<section class="py-24 bg-surface-container-low border-t border-outline-variant/30" id="ubicacion">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="mb-16 text-center max-w-3xl mx-auto">
+<h2 class="font-display-lg text-display-lg md:text-5xl font-bold mb-4">Ubicación y <span class="text-tertiary">Contacto</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Visítanos en nuestro taller especializado en Villa María del Triunfo.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Map Column -->
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl overflow-hidden shadow-xl h-[450px]">
+<iframe allowfullscreen="" class="mix-blend-luminosity opacity-80 hover:opacity-100 transition-opacity" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.123456789!2d-76.9345!3d-12.1678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDEwJzA0LjEiUyA3NsKwNTYnMDQuMiJX!5e0!3m2!1ses!2spe!4v1234567890" style="border:0;" width="100%"></iframe>
+</div>
+<!-- Info Column -->
+<div class="space-y-8">
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-8 card-hover">
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-tertiary text-3xl">location_on</span>
+<div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface mb-2">Nuestra Dirección</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Jr Daniel Alcides Carrión Mz R Lt 1A AAHH 19 de Julio Villa María del Triunfo LIMA, 35</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high border border-outline-variant/30 rounded-xl p-8 card-hover">
+<div class="flex items-start space-x-4 mb-6">
+<span class="material-symbols-outlined text-tertiary text-3xl">schedule</span>
+<h4 class="font-title-md text-title-md font-bold text-on-surface">Horario de Atención</h4>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between font-body-md text-body-md border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Lunes - Viernes</span>
+<span class="text-on-surface font-medium">8:00 AM – 7:00 PM</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md border-b border-outline-variant/30 pb-2">
+<span class="text-on-surface-variant">Sábado</span>
+<span class="text-on-surface font-medium">8:00 AM – 7:00 PM</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Domingo</span>
+<span class="text-error font-medium">Cerrado</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-12 px-gutter border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2">
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface mb-4">Tallermec Lima Sur</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">Taller mecánico especializado en mantenimiento preventivo y correctivo. Tecnología, precisión y confianza para tu vehículo.</p><div class="mt-4 space-y-2">
+<div class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-tertiary mr-2 text-xl">location_on</span>
+<span class="">VMT, Lima 35</span>
+</div>
+<div class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-tertiary mr-2 text-xl">schedule</span>
+<span class="">Lun-Sáb: 8am - 7pm</span>
+</div>
+</div>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-tertiary cursor-pointer transition-colors">qr_code_2</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-tertiary cursor-pointer transition-colors">photo_camera</span>
+</div>
+</div>
+<div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface mb-4">Servicios Rápidos</h4>
+<ul class="space-y-2 font-body-md text-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Mantenimiento</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Frenos</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Alineamiento</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Neumáticos</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Diagnóstico</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface mb-4">Legal</h4>
+<ul class="space-y-2 font-body-md text-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Privacidad</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-on-surface underline transition-all opacity-80 hover:opacity-100" href="#">Términos</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-outline-variant/30 text-center font-body-md text-body-md text-on-surface-variant">© 2026 Tallermec Lima Sur. Todos los derechos reservados.</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-6 right-6 z-50 bg-tertiary text-on-tertiary p-4 rounded-full shadow-[0_10px_25px_rgba(255,182,147,0.4)] hover:bg-tertiary-fixed-dim hover:-translate-y-1 transition-all flex items-center justify-center group" href="https://wa.me/51994422368">
+<span class="material-symbols-outlined text-3xl group-hover:scale-110 transition-transform">chat</span>
+</a>
+
+
+</body></html>
